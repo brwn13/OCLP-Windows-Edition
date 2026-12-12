@@ -1,0 +1,7 @@
+requests
+wxPython
+Pillow
+packaging
+markdown2
+pyinstaller
+tzdata
